@@ -707,7 +707,7 @@
   "course-authoring.course-outline.publish-modal.description": "Publicar todos los cambios no publicados para este {category} ?",
   "course-authoring.course-outline.publish-modal.button.cancel": "Cancelar",
   "course-authoring.course-outline.publish-modal.button.label": "Publicar",
-  "course-authoring.course-outline.section.badge.section-highlights": "Sección destacada",
+  "course-authoring.course-outline.section.badge.section-highlights": "Aspectos destacados de la sección",
   "course-authoring.course-outline.status-bar.start-date": "Fecha de inicio",
   "course-authoring.course-outline.status-bar.pacing-type": "Tipo de estimulación",
   "course-authoring.course-outline.status-bar.pacing-type.self-paced": "A su propio ritmo",
